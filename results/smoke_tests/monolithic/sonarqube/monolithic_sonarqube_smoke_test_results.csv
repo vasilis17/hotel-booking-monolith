@@ -1,0 +1,38 @@
+﻿Metric,Value,Unit
+Cyclomatic Complexity,143,count
+Cognitive Complexity,82,count
+Technical Debt,0,minutes
+Technical Debt Ratio,0.0,percent
+Maintainability Rating,A,rating
+Maintainability Issues,0,count
+Reliability Rating,C,rating
+Reliability Issues,2,count
+Security Rating,D,rating
+Security Issues,3,count
+Security Hotspots,0,count
+Accepted Issues,0,count
+Duplications,0.0,percent
+Lines of Code,1194,lines
+Total Lines,1568,lines
+Statements,305,count
+Functions,69,count
+Classes,36,count
+Files,29,count
+Comment Lines,72,lines
+Comments,5.7,percent
+Cyclomatic Complexity per KLOC,119.77,ratio
+Cognitive Complexity per KLOC,68.68,ratio
+Total Open Issues,5,count
+Blocker Issues,0,count
+High Issues,2,count
+Medium Issues,3,count
+Low Issues,0,count
+Info Issues,0,count
+Total Remediation Effort,280,minutes
+Quality Gate,Passed,status
+Code Coverage,N/A,percent
+Tests Executed,4,count
+Tests Passed,4,count
+Tests Failed,0,count
+Tests Errors,0,count
+Tests Skipped,0,count
