@@ -36,3 +36,6 @@ Thumbs.db
 # JMeter generated results
 *.jtl
 jmeter-results/
+
+# SonarQube local analysis files
+.sonar/
