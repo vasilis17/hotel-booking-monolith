@@ -1,0 +1,366 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796159627609,48,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,44,0,25
+1796159627609,48,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,44,0,25
+1796159628666,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159628666,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159629676,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159629691,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159630699,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159630714,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,19,0,0
+1796159631722,10,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,10,0,0
+1796159631737,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,19,0,0
+1796159632741,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159632772,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159633750,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159633796,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159634773,10,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159634820,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159635798,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159635845,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,19,0,0
+1796159636820,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159636865,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159637843,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159637888,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159638860,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159638906,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159639869,12,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,11,0,0
+1796159639932,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159640884,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159640962,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159641907,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159641985,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159642926,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159643004,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159643942,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159644034,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159644955,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159645064,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159645976,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159646086,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159646998,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159647106,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159648023,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159648131,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159649041,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159649163,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159650063,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159650188,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159651075,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159651214,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159652095,11,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,11,0,0
+1796159652234,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159653120,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159653258,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159654143,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159654284,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159655153,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159655306,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159656177,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159656333,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159657189,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159657358,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,19,0,0
+1796159658197,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159658381,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159659219,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159659407,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159660242,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159660429,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159661260,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159661448,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159662273,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159662478,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159663286,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159663506,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159664308,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159664523,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159665319,10,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159665552,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159666342,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159666576,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159667351,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159667598,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159668375,11,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,11,0,0
+1796159668624,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159669390,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159669653,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159670413,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159670675,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159671437,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159671699,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159672446,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159672727,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159673459,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159673753,13,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,13,0,0
+1796159674483,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159674767,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159675499,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159675793,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159676517,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159676814,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159677530,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159677842,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159678553,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159678865,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159679576,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159679886,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159680588,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159680913,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159681598,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159681941,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159682615,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159682970,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159683636,5003,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,0
+1796159683990,5006,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,0
+1796159689647,5015,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,2
+1796159690000,5004,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,1
+1796159695675,5007,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,1
+1796159696018,5005,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,1
+1796159701692,5015,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,2
+1796159702036,5015,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,1
+1796159707721,5013,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,2
+1796159708063,5013,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,2
+1796159713746,5015,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,2
+1796159714089,5014,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,1
+1796159719773,5012,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,2
+1796159720116,5014,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,1
+1796159725801,5003,GET - Rooms Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Rooms Availability Users 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/rooms,0,0,2
+1796159726144,5015,GET - Reviews Availability,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Reviews Availability Users 2-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,2,http://localhost:8080/api/reviews/room/1,0,0,2
+1796159731811,2312,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,2312,0,2
+1796159732168,1966,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,1965,0,2
+1796159735136,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159735136,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159736148,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159736163,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159737157,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159737188,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159738165,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159738212,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159739174,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159739236,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159740194,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159740256,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159741204,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159741282,13,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,13,0,0
+1796159742227,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159742305,13,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,13,0,0
+1796159743237,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159743329,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159744246,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159744355,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159745259,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159745383,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159746272,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159746411,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159747281,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159747437,12,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,12,0,0
+1796159748306,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159748462,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159749319,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159749489,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159750335,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159750521,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159751358,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159751542,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159752379,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159752565,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159753395,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159753582,13,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,13,0,0
+1796159754403,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159754603,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159755413,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159755632,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159756422,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159756657,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159757432,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159757682,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159758442,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159758706,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159759466,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159759727,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159760477,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159760745,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159761488,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159761770,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159762502,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159762799,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159763516,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159763827,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159764527,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159764854,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159765548,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159765875,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159766561,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159766904,12,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,12,0,0
+1796159767571,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159767929,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159768589,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159768947,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159769604,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159769977,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159770613,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159771007,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159771629,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159772034,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159772647,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159773066,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159773658,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159774092,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159774682,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159775118,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159775692,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159776144,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159776705,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159777172,13,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,13,0,0
+1796159777716,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159778197,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159778727,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159779223,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159779740,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159780239,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159780750,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159781261,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159781759,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159782288,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159782772,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159783320,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159783788,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159784347,21,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,21,0,0
+1796159784799,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159785376,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159785815,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159786403,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159786822,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159787430,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159787831,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159788457,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159788844,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159789484,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,16,0,0
+1796159789854,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159790506,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,19,0,0
+1796159790870,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159791541,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159791883,10,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,10,0,2
+1796159792571,19,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,19,0,2
+1796159792896,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159793599,16,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159793910,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159794625,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159794920,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159795652,21,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,21,0,0
+1796159795931,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159796683,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159796945,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159797713,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159797964,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159798743,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159798974,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159799764,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159799995,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159800790,18,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,18,0,0
+1796159801008,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,8,0,0
+1796159801815,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159802031,6,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,6,0,0
+1796159802837,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159803040,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159803864,17,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,17,0,0
+1796159804051,9,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,9,0,0
+1796159804896,14,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,14,0,0
+1796159805065,7,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,2,http://localhost:8080/api/rooms,7,0,0
+1796159805914,15,GET - Reviews Availability,200,,Reviews Availability Users 2-1,text,true,,2339,134,1,2,http://localhost:8080/api/reviews/room/1,15,0,0
+1796159806085,8,GET - Rooms Availability,200,,Rooms Availability Users 1-1,text,true,,655,125,1,1,http://localhost:8080/api/rooms,8,0,0
