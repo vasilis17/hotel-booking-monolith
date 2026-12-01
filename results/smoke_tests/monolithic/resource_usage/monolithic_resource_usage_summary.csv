@@ -1,0 +1,61 @@
+﻿Category,Metric,Value,Unit
+Configuration,Concurrent Users,50,count
+Configuration,Ramp-up,10,seconds
+Configuration,Duration,60,seconds
+Configuration,Logical Processors,16,count
+Performance,Total Requests,82573,count
+Performance,Successful Requests,82573,count
+Performance,Failed Requests,0,count
+Performance,Error Rate,0,percent
+Performance,Throughput,1373.8,requests/sec
+Performance,Average Response Time,33.2007,ms
+Performance,Minimum Response Time,5,ms
+Performance,Maximum Response Time,787,ms
+Performance,P95 Response Time,41,ms
+Performance,P99 Response Time,61,ms
+Performance,Standard Deviation,8.8346,ms
+Java Idle,CPU Normalized,0.3202,percent
+Java Idle,RAM,279.18,MiB
+Java Idle,Threads,60,count
+Java Load,Average CPU Normalized,24.0607,percent
+Java Load,Minimum CPU Normalized,17.2143,percent
+Java Load,Maximum CPU Normalized,28.5252,percent
+Java Load,Average CPU Core,384.9714,percent
+Java Load,Minimum CPU Core,275.4288,percent
+Java Load,Maximum CPU Core,456.4038,percent
+Java Load,Average RAM,258.3,MiB
+Java Load,Minimum RAM,249.93,MiB
+Java Load,Maximum RAM,259.86,MiB
+Java Load,Average Private Memory,359.2133,MiB
+Java Load,Minimum Private Memory,355.93,MiB
+Java Load,Maximum Private Memory,359.69,MiB
+Java Load,Average Threads,96.5556,count
+Java Load,Minimum Threads,71,count
+Java Load,Maximum Threads,100,count
+PostgreSQL Backend Off,CPU Core,0.04,percent
+PostgreSQL Backend Off,RAM,27.91,MiB
+PostgreSQL Backend Off,Memory Usage,0.37,percent
+PostgreSQL Backend Off,PIDs,6,count
+PostgreSQL Idle,CPU Core,0,percent
+PostgreSQL Idle,RAM,51.88,MiB
+PostgreSQL Idle,Memory Usage,0.68,percent
+PostgreSQL Idle,PIDs,16,count
+PostgreSQL Load,Average CPU Core,57.2795,percent
+PostgreSQL Load,Minimum CPU Core,0.01,percent
+PostgreSQL Load,Maximum CPU Core,67.01,percent
+PostgreSQL Load,Average CPU Normalized,3.58,percent
+PostgreSQL Load,Minimum CPU Normalized,0.0006,percent
+PostgreSQL Load,Maximum CPU Normalized,4.1881,percent
+PostgreSQL Load,Average RAM,53.1126,MiB
+PostgreSQL Load,Minimum RAM,51.97,MiB
+PostgreSQL Load,Maximum RAM,53.76,MiB
+PostgreSQL Load,Average Memory Usage,0.6979,percent
+PostgreSQL Load,Minimum Memory Usage,0.68,percent
+PostgreSQL Load,Maximum Memory Usage,0.71,percent
+PostgreSQL Load,Average PIDs,16,count
+PostgreSQL Load,Minimum PIDs,16,count
+PostgreSQL Load,Maximum PIDs,16,count
+Monitoring,Java Total Samples,25,count
+Monitoring,Java Load Samples,18,count
+Monitoring,PostgreSQL Total Samples,25,count
+Monitoring,PostgreSQL Load Samples,19,count
